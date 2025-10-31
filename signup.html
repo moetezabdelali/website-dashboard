@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Sign Up</title>
+<script language="javascript" src="singupcheck.js"></script>
+<link href="style.css" rel="stylesheet" type="text/css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300&display=swap" rel="stylesheet">
+</head>
+
+<body>
+	<span><center>Sign Up</center></span>
+	<form method="POST" action="signup.php" onsubmit="return verif()">
+	<table width="700" class="tab">
+  <tbody>
+    <tr>
+      <td><label class="label">Nom Et Prenom</label></td>
+      <td><input type="text" name="np" id="np"></td>
+    </tr>
+    <tr>
+      <td><label class="label">Mot De Passe</label></td>
+      <td><input type="password" name="mdp" id="mdp"></td>
+    </tr>
+    <tr>
+      <td><label class="label">Cin</label></td>
+      <td><input type="text" name="cin" id="cin"></td>
+    </tr>
+    <tr>
+      <td><label class="label">Email</label></td>
+      <td><input type="email" name="email" id="email"></td>
+    </tr>
+	<tr>
+      <td><label class="label">Direction</label></td>
+      <td>
+		  <select name="dir" id="dir">
+        <option value="0">Direction</option>
+			  <option value="PHP">PHP</option>
+			  <option value="FRAMEWORK">FRAMEWORK</option>
+			  <option value="BOOTSTRAP">Bootstrap</option>
+			  <option value="MYSQL">MySQL</option>
+		  </select>
+		</td>
+    </tr>
+	<tr>
+      <td><label class="label">Entreprise</label></td>
+      <td><input type="text" name="entr" id="entr"></td>
+    </tr>
+	<tr>
+      <td><input type="submit" class="button" value="Ajouter"></td>
+      <td><input type="reset" class="button" value="Effacer"></td>
+    </tr>
+  </tbody>
+</table>
+</form>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Log In</title>
+<script language="javascript" src="logincheck.js"></script>
+<link href="style.css" rel="stylesheet" type="text/css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300&display=swap" rel="stylesheet">
+</head>
+
+<body>
+	<div class="form">
+		<h1>Bienvenue Cher Client</h1>
+		<form method="POST" action="admin.php"  onsubmit="return verif()">
+		<table>
+	  <tbody>
+		<tr class="input">
+		  <td class="t"><label>E-mail</label></td>
+		  <td><input type="email" id="email" name="e" placeholder="Saisir Votre Email"></td>
+		</tr>
+		<tr class="input">
+		  <td class="t"><label>Mot De Passe</label></td>
+		  <td><input type="password" id="password" name="mdp" placeholder="Saisir Votre Mot De Passe">
+	      </td>
+		</tr>
+		<tr>
+		  <td colspan="2">
+			  <input type="submit" class="button" value="Connecter">
+			</td>
+		</tr>
+	  </tbody>
+	</table>
+	<h3>Inscription <a href="signup.html">Ici</a></h3>
+    </form>
+	</div>
+</body>
+</html>

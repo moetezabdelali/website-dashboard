@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Publier Cycle</title>
+<script language="javascript" src="formatcheck.js"></script>
+<link href="style.css" rel="stylesheet" type="text/css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300&display=swap" rel="stylesheet">
+</head>
+
+<body>
+	<span><center>Ajouter Formateur</center></span>
+	<form method="POST" action="ajouformat.php" onsubmit="return verif()">
+	<table width="700" class="tab">
+  <tbody>
+    <tr>
+      <td><label class="label">Formateur ID</label></td>
+      <td><input type="text" name="formid" id="formid"></td>
+    </tr>
+    <tr>
+      <td><label class="label">Nom Et Prenom</label></td>
+      <td><input type="text" name="np" id="np"></td>
+    </tr>
+    <tr>
+      <td><label class="label">Cin</label></td>
+      <td><input type="text" name="cin" id="cin"></td>
+    </tr>
+	<tr>
+      <td><label class="label">Specialite</label></td>
+      <td><input type="text" name="spec" id="spec"></td>
+    </tr>
+    <tr>
+      <td><label class="label">Direction</label></td>
+      <td><input type="text" name="direc" id="direc"></td>
+    </tr>
+	<tr>
+      <td><input type="submit" class="button" value="Ajouter"></td>
+      <td><input type="reset" class="button" value="Effacer"></td>
+    </tr>
+  </tbody>
+</table>
+</form>
+</body>
+</html>
